@@ -3,7 +3,7 @@ name: Artillery Load Test
 on:
   push:
     branches:
-      - main
+      - master
 
 jobs:
   load-test:
