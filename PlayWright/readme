@@ -1,0 +1,14 @@
+
+#Install @playwright/test
+npm install --save-dev @playwright/test
+
+#Install Artillery Playwright reporter
+npm install -D @artilleryio/playwright-reporter
+
+#Install browsers
+npx playwright install
+
+#Set API key 
+$env:ARTILLERY_CLOUD_API_KEY="your_api_key_here"
+ex.
+$env:ARTILLERY_CLOUD_API_KEY="a9_hdlfll1m13tofzgushb658fsez2i3pz9"

@@ -1,0 +1,13 @@
+config:
+  target: "https://example.com"
+  phases:
+    - duration: 30
+      arrivalRate: 2
+  engines:
+    playwright: {}
+  processor: "./flows.js"
+
+scenarios:
+  - engine: playwright
+    flowFunction: "playwrightFlow"
+    flow: []

@@ -1,0 +1,19 @@
+# Run test without cloud
+artillery run test.yml
+
+# Set API key to connect to Cloud
+$env:ARTILLERY_CLOUD_API_KEY="YOUR_API_KEY"
+Example:
+$env:ARTILLERY_CLOUD_API_KEY="a9_hdlfll1m13tofzgushb658fsez2i3pz9"
+
+# Verify API key
+echo $env:ARTILLERY_CLOUD_API_KEY
+
+# Run test with Cloud
+artillery run test.yml --record
+
+# Generate report
+artillery run test.yml --output report.json
+
+# Generate report to Folder
+artillery run test.yml --output Reports/report.json
